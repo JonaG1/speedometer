@@ -1,0 +1,70 @@
+/* Write your CSS here */
+
+.speed_bg {
+  background-color: #07080c;
+  width: 100vw;
+  height: 100vh;
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.header_content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.header {
+  font-family: 'Roboto';
+  color: #ffff;
+  margin: 0px;
+  display: flex;
+  justify-content: center;
+  padding-top: 50px;
+}
+
+.image_speed {
+  height: 50vh;
+  width: 50vw;
+}
+
+.btn-elements {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.btn_accelerate {
+  width: 110px;
+  margin: 10px;
+  height: 30px;
+  border-radius: 10px;
+  background-color: #0b69ff;
+  border: none;
+  font-size: 15px;
+  color: #ffff;
+  cursor: pointer;
+  outline: none;
+}
+
+.btn_break {
+  width: 110px;
+  margin: 10px;
+  height: 30px;
+  border-radius: 10px;
+  background-color: transparent;
+  border-style: solid;
+  font-size: 15px;
+  color: #ffff;
+  border-color: #ffff;
+  cursor: pointer;
+  outline: none;
+}
+
+p {
+  color: #ffff;
+  text-align: center;
+}
